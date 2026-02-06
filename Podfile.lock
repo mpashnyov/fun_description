@@ -1,0 +1,16 @@
+PODS:
+  - TestLibical (2.0.0.r6)
+
+DEPENDENCIES:
+  - TestLibical (from `test-libical`)
+
+EXTERNAL SOURCES:
+  TestLibical:
+    :path: test-libical
+
+SPEC CHECKSUMS:
+  TestLibical: f4ee79415885355b8c69dd9316d938673c0bbd5d
+
+PODFILE CHECKSUM: 523c9504d133c711d62bc3bf5bde85f9667a9962
+
+COCOAPODS: 1.11.3
